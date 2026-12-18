@@ -2,6 +2,8 @@
 
 A wireless Bluetooth Low Energy (BLE) HID air mouse built on a breadboard using an **ESP32**, **MPU-6050** gyroscope, **128x64 SSD1306 OLED** display, and a single tactile push button (`GPIO 4`).
 
+![ESP32 BLE Air Mouse Setup](air-mouse-setup.jpg)
+
 ## Features
 - **Wireless BLE HID Mouse:** Connects directly as a standard Bluetooth mouse with custom HID report descriptor (`Report ID 1`).
 - **Motion-to-Cursor Control:** Translates MPU-6050 gyroscope tilt/rotation into smooth relative `X` and `Y` cursor movement with deadzone filtering, axis inversion/swap options, and sensitivity tuning.
