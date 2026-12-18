@@ -5,7 +5,9 @@ A wireless Bluetooth Low Energy (BLE) HID air mouse built on a breadboard using 
 ![ESP32 BLE Air Mouse Setup](air-mouse-setup.jpg)
 
 
-https://github.com/user-attachments/assets/28b328d6-b770-4af7-8bfc-3a660129991e
+
+https://github.com/user-attachments/assets/85a8d84a-7909-4b27-8431-60cd5f7a27e9
+
 
 ## Features
 - **Wireless BLE HID Mouse:** Connects directly as a standard Bluetooth mouse with custom HID report descriptor (`Report ID 1`).
